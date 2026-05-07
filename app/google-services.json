@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737834687109",
+    "project_id": "lab5-nikhaziq",
+    "storage_bucket": "lab5-nikhaziq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737834687109:android:926d863c1ddd39d41827ec",
+        "android_client_info": {
+          "package_name": "com.example.lab5_nikhaziq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjNcmA80tolAQuXk8zcd-no8SmE6gugKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
